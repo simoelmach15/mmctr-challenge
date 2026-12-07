@@ -1,0 +1,27 @@
+# Données et fichiers lourds (ne jamais pousser)
+*.parquet
+*.model
+*.zip
+*.log
+data/
+checkpoints/
+submission/
+livrables/
+livrables_t2/
+
+# Prédictions
+prediction.csv
+
+# Notebooks et Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Secrets et fichiers personnels
+.env
+*.key
+kaggle.json
+
+# Système
+.DS_Store
+Thumbs.db
