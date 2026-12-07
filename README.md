@@ -27,12 +27,14 @@ Liens :
 ├── README.md
 ├── .gitignore
 ├── task1/
-│   └── task1_pca_bert_clip.ipynb      # PCA(BERT, 64 dim.) + PCA(CLIP, 64 dim.)
+    ├── task1_pca_bert_clip.ipynb      # PCA(BERT, 64 dim.) + PCA(CLIP, 64 dim.)
+    └── task1_courbes_auc.png          # courbes AUC
 └── task2/
     ├── task2_dim32.ipynb              # embedding_dim = 32
     ├── task2_drop03.ipynb             # net_dropout = 0,3
     ├── task2_reg1e5.ipynb             # embedding_regularizer = 1e-5
-    └── task2_lr5e4.ipynb              # learning_rate = 5e-4
+    ├── task2_lr5e4.ipynb              # learning_rate = 5e-4
+    └── task2_ecarts_auc.png           # ecarts AUC
 ```
 
 Les notebooks clonent le code de la baseline depuis son dépôt d'origine : ce code n'est pas recopié ici.
