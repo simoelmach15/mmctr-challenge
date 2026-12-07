@@ -2,7 +2,7 @@
 
 Travail réalisé dans le cadre du Master Big Data & Systèmes Intelligents (FSDM, USMBA Fès), sur le **MM-CTR Challenge** (workshop EReL@MIR, WebConf 2025).
 
-**Auteur :** Mohammed
+**Auteur :** Mohammed El Machrouhi
 
 ## Contexte
 
