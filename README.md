@@ -26,6 +26,7 @@ Liens :
 .
 ├── README.md
 ├── .gitignore
+├── Graphical Abstract.png
 ├── task1/
     ├── task1_pca_bert_clip.ipynb      # PCA(BERT, 64 dim.) + PCA(CLIP, 64 dim.)
     └── task1_courbes_auc.png          # courbes AUC
